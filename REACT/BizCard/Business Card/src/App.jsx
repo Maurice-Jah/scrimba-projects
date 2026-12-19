@@ -6,6 +6,11 @@ import Footer from './components/Footer';
 function App() {
   return (
     <div className="card">
+      <label className="theme-toggle">
+        <input type="checkbox" />
+        <span className="label-dark">Dark Mode</span>
+        <span className="label-light">Light Mode</span>
+      </label>
       <Header />
       <Main />
       <Footer />
