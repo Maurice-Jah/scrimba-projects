@@ -1,0 +1,40 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --primary-color: #ff6f61;
+  --secondary-color: #4caf50;
+  --background-color: #f5f5f5;
+  --text-color: #333;
+  --font-family: 'Inter', 'Arial', sans-serif;
+  --white-color: #fff;
+}
+
+body {
+  font-family: var(--font-family);
+}
+
+header {
+  background-color: var(--primary-color);
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  justify-content: center;
+  gap: 0.5rem;
+  color: var(--white-color);
+}
+
+header img {
+  width: 24px;
+  height: 24px;
+}
+
+heder p {
+  font-size: 0.8rem;
+  font-weight: 500;
+}

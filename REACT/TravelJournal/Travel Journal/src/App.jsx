@@ -1,7 +1,12 @@
+import imgGlobe from './assets/globe.svg';
 function App() {
   return (
     <>
-      <h1>My Travel Journal</h1>
+      <header>
+        <img src={imgGlobe} alt="globe-img" />
+        <p>my travel journal.</p>
+      </header>
+      <main></main>
     </>
   );
 }
